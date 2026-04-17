@@ -1,0 +1,2 @@
+# No external dependencies — uses Python stdlib only.
+# Requires AnkiConnect add-on (code 2055492159) running in Anki.
